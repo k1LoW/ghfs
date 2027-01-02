@@ -1,10 +1,10 @@
 module github.com/k1LoW/ghfs
 
-go 1.26.0
+go 1.26.8
 
 require (
 	github.com/google/go-github/v90 v90.0.0
-	github.com/k1LoW/go-github-client/v90 v90.0.24
+	github.com/k1LoW/go-github-client/v90 v90.0.25
 )
 
 require (
@@ -14,6 +14,7 @@ require (
 	github.com/golang-jwt/jwt/v4 v4.5.2 // indirect
 	github.com/google/go-github/v88 v88.0.0 // indirect
 	github.com/google/go-querystring v1.2.0 // indirect
-	github.com/kr/pretty v0.3.1 // indirect
+	github.com/kr/text v0.2.0 // indirect
+	github.com/rogpeppe/go-internal v1.9.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
