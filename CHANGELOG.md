@@ -1,5 +1,10 @@
 # Changelog
 
+## [v1.6.1](https://github.com/k1LoW/ghfs/compare/v1.6.0...v1.6.1) - 2027-01-02
+
+- chore(deps): bump github.com/k1LoW/go-github-client/v90 from 90.0.24 to 90.0.25 in the dependencies group by @dependabot[bot] in https://github.com/k1LoW/ghfs/pull/61
+- chore(deps): bump the dependencies group with 3 updates by @dependabot[bot] in https://github.com/k1LoW/ghfs/pull/62
+
 ## [v1.6.0](https://github.com/k1LoW/ghfs/compare/v1.5.3...v1.6.0) - 2026-09-27
 
 - chore(deps): bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/k1LoW/ghfs/pull/50
